@@ -1,0 +1,24 @@
+# Binaries
+*.exe
+dslc
+out
+
+# Object files
+*.o
+
+# Generated C files
+out.c
+temp.dsl
+input.dsl
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MSVC / IDE
+.vscode/
+.idea/
+*.swp
